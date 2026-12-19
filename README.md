@@ -20,3 +20,9 @@ https://drive.google.com/file/d/1koG7J-bB-9JBVL6zwBUc8rfyRVoYcDOE/view?usp=drive
 https://drive.google.com/file/d/1ISMymw7T3i_D4Oo_wTJ7e_Te2rgvZmGo/view?usp=sharing
 - Added BT25, EX12, ST23, ST24
 - Added P-239 - P-244
+
+## 2026/12/19
+https://drive.google.com/file/d/1ISMymw7T3i_D4Oo_wTJ7e_Te2rgvZmGo/view?usp=sharing
+- Added BT26, EX13, BT27, ST25, ST26
+- Added ED01, BD01, BD02, SD01, SD02 (physical cards only)
+- Added P-245 - P-250
