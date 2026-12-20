@@ -26,7 +26,7 @@ https://drive.google.com/file/d/1ISMymw7T3i_D4Oo_wTJ7e_Te2rgvZmGo/view?usp=shari
 - Added BT26, EX13, BT27, ST25, ST26
 - Added ED01, BD01, BD02, SD01, SD02 (physical cards only)
 - Added P-245 - P-250
-- 
+
 ## 2026/12/20
 https://drive.google.com/file/d/12PEBmmxJNxFL1xC-isMUDFP9KMJlzq3x/view?usp=sharing
 - Added LM-057 - LM-068
